@@ -4959,5 +4959,16 @@
     "last_verified": null,
     "consecutive_failures": 0,
     "status": "discovered"
+  },
+  {
+    "source_repo": "BorisKarakolev/my-iptv",
+    "playlist_url": "https://raw.githubusercontent.com/BorisKarakolev/my-iptv/main/playlist.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2026-12-07T06:41:58.919164+08:00",
+    "stars": 0,
+    "last_push": "2026-12-06T19:52:33Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
   }
 ]
