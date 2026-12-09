@@ -5520,5 +5520,49 @@
     "last_verified": null,
     "consecutive_failures": 0,
     "status": "discovered"
+  },
+  {
+    "source_repo": "riyadmondol2006/TellyBari",
+    "playlist_url": "https://raw.githubusercontent.com/riyadmondol2006/TellyBari/main/core/parsing/src/test/resources/fixtures/iptv-org-index-excerpt.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2026-12-09T09:47:43.179597+08:00",
+    "stars": 2,
+    "last_push": "2026-12-07T23:01:36Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "riyadmondol2006/TellyBari",
+    "playlist_url": "https://raw.githubusercontent.com/riyadmondol2006/TellyBari/main/core/playback/src/test/resources/streams/audio/index.m3u8",
+    "discovered_via": "github_search",
+    "discovered_at": "2026-12-09T09:47:43.182794+08:00",
+    "stars": 2,
+    "last_push": "2026-12-07T23:01:36Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "riyadmondol2006/TellyBari",
+    "playlist_url": "https://raw.githubusercontent.com/riyadmondol2006/TellyBari/main/core/playback/src/test/resources/streams/hls/index.m3u8",
+    "discovered_via": "github_search",
+    "discovered_at": "2026-12-09T09:47:43.185765+08:00",
+    "stars": 2,
+    "last_push": "2026-12-07T23:01:36Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "albazaztariq-maker/us-clean-list",
+    "playlist_url": "https://raw.githubusercontent.com/albazaztariq-maker/us-clean-list/main/us-clean.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2026-12-09T09:50:21.941428+08:00",
+    "stars": 0,
+    "last_push": "2026-12-08T14:04:09Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
   }
 ]
