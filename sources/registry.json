@@ -5564,5 +5564,27 @@
     "last_verified": null,
     "consecutive_failures": 0,
     "status": "discovered"
+  },
+  {
+    "source_repo": "thisisRust/iptv-hu",
+    "playlist_url": "https://raw.githubusercontent.com/thisisRust/iptv-hu/main/playlist.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2026-12-10T14:09:42.166953+08:00",
+    "stars": 0,
+    "last_push": "2026-12-09T18:18:38Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "mechanics-37/arabic-tv",
+    "playlist_url": "https://raw.githubusercontent.com/mechanics-37/arabic-tv/main/arabic.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2026-12-10T14:12:41.348823+08:00",
+    "stars": 0,
+    "last_push": "2026-12-10T02:14:45Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
   }
 ]
