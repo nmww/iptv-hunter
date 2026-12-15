@@ -5729,5 +5729,115 @@
     "last_verified": null,
     "consecutive_failures": 0,
     "status": "discovered"
+  },
+  {
+    "source_repo": "wangjiayun110-art/iptv-web",
+    "playlist_url": "https://raw.githubusercontent.com/wangjiayun110-art/iptv-web/master/all.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2026-12-15T20:44:27.710641+08:00",
+    "stars": 2,
+    "last_push": "2026-12-15T11:15:23Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "wangjiayun110-art/iptv-web",
+    "playlist_url": "https://raw.githubusercontent.com/wangjiayun110-art/iptv-web/master/cctv.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2026-12-15T20:44:27.713046+08:00",
+    "stars": 2,
+    "last_push": "2026-12-15T11:15:23Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "wangjiayun110-art/iptv-web",
+    "playlist_url": "https://raw.githubusercontent.com/wangjiayun110-art/iptv-web/master/cn-stv.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2026-12-15T20:44:27.715194+08:00",
+    "stars": 2,
+    "last_push": "2026-12-15T11:15:23Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "wangjiayun110-art/iptv-web",
+    "playlist_url": "https://raw.githubusercontent.com/wangjiayun110-art/iptv-web/master/complete.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2026-12-15T20:44:27.717337+08:00",
+    "stars": 2,
+    "last_push": "2026-12-15T11:15:23Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "wangjiayun110-art/iptv-web",
+    "playlist_url": "https://raw.githubusercontent.com/wangjiayun110-art/iptv-web/master/hktw.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2026-12-15T20:44:27.719487+08:00",
+    "stars": 2,
+    "last_push": "2026-12-15T11:15:23Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "wangjiayun110-art/iptv-web",
+    "playlist_url": "https://raw.githubusercontent.com/wangjiayun110-art/iptv-web/master/iptv4.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2026-12-15T20:44:27.721628+08:00",
+    "stars": 2,
+    "last_push": "2026-12-15T11:15:23Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "wangjiayun110-art/iptv-web",
+    "playlist_url": "https://raw.githubusercontent.com/wangjiayun110-art/iptv-web/master/live.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2026-12-15T20:44:27.723786+08:00",
+    "stars": 2,
+    "last_push": "2026-12-15T11:15:23Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "wangjiayun110-art/iptv-web",
+    "playlist_url": "https://raw.githubusercontent.com/wangjiayun110-art/iptv-web/master/tvbus.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2026-12-15T20:44:27.725970+08:00",
+    "stars": 2,
+    "last_push": "2026-12-15T11:15:23Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "wangjiayun110-art/iptv-web",
+    "playlist_url": "https://raw.githubusercontent.com/wangjiayun110-art/iptv-web/master/valid.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2026-12-15T20:44:27.728170+08:00",
+    "stars": 2,
+    "last_push": "2026-12-15T11:15:23Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "wangjiayun110-art/iptv-web",
+    "playlist_url": "https://raw.githubusercontent.com/wangjiayun110-art/iptv-web/master/yingshi.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2026-12-15T20:44:27.730342+08:00",
+    "stars": 2,
+    "last_push": "2026-12-15T11:15:23Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
   }
 ]
