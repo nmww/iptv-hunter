@@ -5839,5 +5839,27 @@
     "last_verified": null,
     "consecutive_failures": 0,
     "status": "discovered"
+  },
+  {
+    "source_repo": "cicivi/jsyd-iptv",
+    "playlist_url": "https://raw.githubusercontent.com/cicivi/jsyd-iptv/main/m3u/iptv.m3u8",
+    "discovered_via": "github_search",
+    "discovered_at": "2026-12-16T15:42:56.313836+08:00",
+    "stars": 31,
+    "last_push": "2026-12-15T08:50:41Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "yashar-limit/iptv-epg",
+    "playlist_url": "https://raw.githubusercontent.com/yashar-limit/iptv-epg/main/playlist_channels.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2026-12-16T15:52:03.742648+08:00",
+    "stars": 0,
+    "last_push": "2026-12-16T03:15:41Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
   }
 ]
