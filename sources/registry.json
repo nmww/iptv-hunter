@@ -5872,5 +5872,71 @@
     "last_verified": null,
     "consecutive_failures": 0,
     "status": "discovered"
+  },
+  {
+    "source_repo": "DevelopersCoffee/airo",
+    "playlist_url": "https://raw.githubusercontent.com/DevelopersCoffee/airo/main/docs/review/play-console-public-domain.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2026-12-19T04:32:57.254735+08:00",
+    "stars": 21,
+    "last_push": "2026-12-15T11:12:54Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "DevelopersCoffee/airo",
+    "playlist_url": "https://raw.githubusercontent.com/DevelopersCoffee/airo/main/docs/testing/fixtures/fire-tv-cv017-playlist-a.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2026-12-19T04:32:57.259372+08:00",
+    "stars": 21,
+    "last_push": "2026-12-15T11:12:54Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "DevelopersCoffee/airo",
+    "playlist_url": "https://raw.githubusercontent.com/DevelopersCoffee/airo/main/docs/testing/fixtures/fire-tv-cv017-playlist-b.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2026-12-19T04:32:57.263628+08:00",
+    "stars": 21,
+    "last_push": "2026-12-15T11:12:54Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "DevelopersCoffee/airo",
+    "playlist_url": "https://raw.githubusercontent.com/DevelopersCoffee/airo/main/e2e/fixtures/airo-tv-viewport.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2026-12-19T04:32:57.267826+08:00",
+    "stars": 21,
+    "last_push": "2026-12-15T11:12:54Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "DevelopersCoffee/airo",
+    "playlist_url": "https://raw.githubusercontent.com/DevelopersCoffee/airo/main/iptv-data/fixtures/iptv-org/index.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2026-12-19T04:32:57.272014+08:00",
+    "stars": 21,
+    "last_push": "2026-12-15T11:12:54Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "DevelopersCoffee/airo",
+    "playlist_url": "https://raw.githubusercontent.com/DevelopersCoffee/airo/main/iptv-data/tests/fixtures/sample_m3u.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2026-12-19T04:32:57.276198+08:00",
+    "stars": 21,
+    "last_push": "2026-12-15T11:12:54Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
   }
 ]
