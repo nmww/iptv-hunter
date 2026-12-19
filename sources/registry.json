@@ -5938,5 +5938,27 @@
     "last_verified": null,
     "consecutive_failures": 0,
     "status": "discovered"
+  },
+  {
+    "source_repo": "chriz-3656/streamflix",
+    "playlist_url": "https://raw.githubusercontent.com/chriz-3656/streamflix/main/android/app/src/main/assets/iptvitaly.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2026-12-20T03:43:00.244639+08:00",
+    "stars": 32,
+    "last_push": "2026-12-19T14:31:11Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "chriz-3656/streamflix",
+    "playlist_url": "https://raw.githubusercontent.com/chriz-3656/streamflix/main/playlists/iptvitaly.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2026-12-20T03:43:00.247483+08:00",
+    "stars": 32,
+    "last_push": "2026-12-19T14:31:11Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
   }
 ]
