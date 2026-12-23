@@ -5971,5 +5971,148 @@
     "last_verified": null,
     "consecutive_failures": 0,
     "status": "discovered"
+  },
+  {
+    "source_repo": "Kepler75/StremioK",
+    "playlist_url": "https://raw.githubusercontent.com/Kepler75/StremioK/main/dist/probes/media/hls/aonly/live.m3u8",
+    "discovered_via": "github_search",
+    "discovered_at": "2026-12-24T05:16:28.658611+08:00",
+    "stars": 26,
+    "last_push": "2026-12-23T18:59:01Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "Kepler75/StremioK",
+    "playlist_url": "https://raw.githubusercontent.com/Kepler75/StremioK/main/dist/probes/media/hls/aonly/vod.m3u8",
+    "discovered_via": "github_search",
+    "discovered_at": "2026-12-24T05:16:28.662240+08:00",
+    "stars": 26,
+    "last_push": "2026-12-23T18:59:01Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "Kepler75/StremioK",
+    "playlist_url": "https://raw.githubusercontent.com/Kepler75/StremioK/main/dist/probes/media/hls/fmp4/live.m3u8",
+    "discovered_via": "github_search",
+    "discovered_at": "2026-12-24T05:16:28.665767+08:00",
+    "stars": 26,
+    "last_push": "2026-12-23T18:59:01Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "Kepler75/StremioK",
+    "playlist_url": "https://raw.githubusercontent.com/Kepler75/StremioK/main/dist/probes/media/hls/fmp4/vod.m3u8",
+    "discovered_via": "github_search",
+    "discovered_at": "2026-12-24T05:16:28.669239+08:00",
+    "stars": 26,
+    "last_push": "2026-12-23T18:59:01Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "Kepler75/StremioK",
+    "playlist_url": "https://raw.githubusercontent.com/Kepler75/StremioK/main/dist/probes/media/hls/master-alt-live.m3u8",
+    "discovered_via": "github_search",
+    "discovered_at": "2026-12-24T05:16:28.672705+08:00",
+    "stars": 26,
+    "last_push": "2026-12-23T18:59:01Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "Kepler75/StremioK",
+    "playlist_url": "https://raw.githubusercontent.com/Kepler75/StremioK/main/dist/probes/media/hls/master-alt-vod.m3u8",
+    "discovered_via": "github_search",
+    "discovered_at": "2026-12-24T05:16:28.676152+08:00",
+    "stars": 26,
+    "last_push": "2026-12-23T18:59:01Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "Kepler75/StremioK",
+    "playlist_url": "https://raw.githubusercontent.com/Kepler75/StremioK/main/dist/probes/media/hls/master-plain.m3u8",
+    "discovered_via": "github_search",
+    "discovered_at": "2026-12-24T05:16:28.679636+08:00",
+    "stars": 26,
+    "last_push": "2026-12-23T18:59:01Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "Kepler75/StremioK",
+    "playlist_url": "https://raw.githubusercontent.com/Kepler75/StremioK/main/dist/probes/media/hls/master-ts.m3u8",
+    "discovered_via": "github_search",
+    "discovered_at": "2026-12-24T05:16:28.683123+08:00",
+    "stars": 26,
+    "last_push": "2026-12-23T18:59:01Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "Kepler75/StremioK",
+    "playlist_url": "https://raw.githubusercontent.com/Kepler75/StremioK/main/dist/probes/media/hls/ts/live-pdt.m3u8",
+    "discovered_via": "github_search",
+    "discovered_at": "2026-12-24T05:16:28.686712+08:00",
+    "stars": 26,
+    "last_push": "2026-12-23T18:59:01Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "Kepler75/StremioK",
+    "playlist_url": "https://raw.githubusercontent.com/Kepler75/StremioK/main/dist/probes/media/hls/ts/live.m3u8",
+    "discovered_via": "github_search",
+    "discovered_at": "2026-12-24T05:16:28.690237+08:00",
+    "stars": 26,
+    "last_push": "2026-12-23T18:59:01Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "Kepler75/StremioK",
+    "playlist_url": "https://raw.githubusercontent.com/Kepler75/StremioK/main/dist/probes/media/hls/ts/vod.m3u8",
+    "discovered_via": "github_search",
+    "discovered_at": "2026-12-24T05:16:28.693775+08:00",
+    "stars": 26,
+    "last_push": "2026-12-23T18:59:01Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "Kepler75/StremioK",
+    "playlist_url": "https://raw.githubusercontent.com/Kepler75/StremioK/main/dist/probes/media/hls/vonly/live.m3u8",
+    "discovered_via": "github_search",
+    "discovered_at": "2026-12-24T05:16:28.697280+08:00",
+    "stars": 26,
+    "last_push": "2026-12-23T18:59:01Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "Kepler75/StremioK",
+    "playlist_url": "https://raw.githubusercontent.com/Kepler75/StremioK/main/dist/probes/media/hls/vonly/vod.m3u8",
+    "discovered_via": "github_search",
+    "discovered_at": "2026-12-24T05:16:28.700834+08:00",
+    "stars": 26,
+    "last_push": "2026-12-23T18:59:01Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
   }
 ]
