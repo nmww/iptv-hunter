@@ -6664,5 +6664,16 @@
     "last_verified": null,
     "consecutive_failures": 0,
     "status": "discovered"
+  },
+  {
+    "source_repo": "wangyooujin/tivinbplus-site",
+    "playlist_url": "https://raw.githubusercontent.com/wangyooujin/tivinbplus-site/main/demo/demo.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2026-12-28T04:34:10.198821+08:00",
+    "stars": 30,
+    "last_push": "2026-12-27T14:50:02Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
   }
 ]
