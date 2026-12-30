@@ -6906,5 +6906,49 @@
     "last_verified": null,
     "consecutive_failures": 0,
     "status": "discovered"
+  },
+  {
+    "source_repo": "hbelardita/argentina-tv-m3u",
+    "playlist_url": "https://raw.githubusercontent.com/hbelardita/argentina-tv-m3u/main/argentina.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2026-12-31T05:56:58.993715+08:00",
+    "stars": 0,
+    "last_push": "2026-12-30T17:57:07Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "hbelardita/argentina-tv-m3u",
+    "playlist_url": "https://raw.githubusercontent.com/hbelardita/argentina-tv-m3u/main/sources/argentina-extra.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2026-12-31T05:56:58.997008+08:00",
+    "stars": 0,
+    "last_push": "2026-12-30T17:57:07Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "hbelardita/argentina-tv-m3u",
+    "playlist_url": "https://raw.githubusercontent.com/hbelardita/argentina-tv-m3u/main/sources/tigre-argentina.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2026-12-31T05:56:59.000145+08:00",
+    "stars": 0,
+    "last_push": "2026-12-30T17:57:07Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "BluneDev/Tellie",
+    "playlist_url": "https://raw.githubusercontent.com/BluneDev/Tellie/main/android/app/src/test/resources/m3u/bom_crlf.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2026-12-31T06:03:37.206069+08:00",
+    "stars": 22,
+    "last_push": "2026-12-30T21:20:27Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
   }
 ]
