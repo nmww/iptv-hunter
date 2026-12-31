@@ -70,7 +70,12 @@ def main():
         by_name[c["norm_name"]].append(c)
     selected = []
     for name, items in by_name.items():
-        items.sort(key=lambda x: x.get("resp_time_ms", 0))
+        # ⛔ DO NOT REVERT · 选源排序契约（2026-12-31，质量优化）
+        # 【为什么】旧逻辑只按 resp_time_ms 排，快但不稳的来源会挤掉高信任源；
+        #   现在「高信任源优先 → 同档按响应时间」。改排序前先确认与 validate 的
+        #   每频道候选配额（config: max_candidates_per_channel=8，保留 same_channel_keep=3）配套。
+        items.sort(key=lambda x: (0 if x.get("trust") == "high" else 1,
+                                  x.get("resp_time_ms", 0)))
         selected.extend(items[:keep])
 
     # 分组统计（按配置顺序 + 其他）

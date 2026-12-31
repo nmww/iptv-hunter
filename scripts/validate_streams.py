@@ -24,6 +24,7 @@ import json
 import time
 import argparse
 import subprocess
+from datetime import datetime, timezone
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
@@ -129,6 +130,63 @@ def validate_one(item, cfg, log):
     }
 
 
+def _filter_candidates(items, cfg, log):
+    """候选收敛（只影响本轮验证范围，不改 dedup 产物）：
+    1) 来源为「近期已判定 failed」的源，本轮跳过验证，避免每天白验死源；
+       到期（failed_source_retry_days）后会重新验证，配合 retire 阈值完成淘汰/复活流程。
+    2) 每频道最多验证 max_candidates_per_channel 条（高信任源优先），
+       因为 generate_m3u 每频道只保留前 same_channel_keep(3) 条，多验无用。
+    ⚠️ 被跳过的条目不产生验证结果；main() 里 registry 聚合必须只统计「真正验证过」的条目，
+    否则会把被跳过误记成失败（见下方 ⛔ 注释）。
+    """
+    retry_days = C._default_int(cfg, "validate", "failed_source_retry_days", 3)
+    cap = C._default_int(cfg, "validate", "max_candidates_per_channel", 8)
+
+    reg = C.read_json(REGISTRY_PATH, default=[])
+    now = datetime.now(timezone.utc)
+    skip_pu = set()
+    for entry in reg:
+        if entry.get("status") != "failed":
+            continue
+        last = entry.get("last_attempt") or entry.get("last_verified")
+        if not last:
+            continue
+        try:
+            dt = datetime.fromisoformat(last.replace("Z", "+00:00"))
+        except ValueError:
+            continue
+        if (now - dt).total_seconds() < retry_days * 86400:
+            skip_pu.add(C.normalize_url(entry.get("playlist_url", "")))
+
+    filtered = []
+    skipped = 0
+    for it in items:
+        if C.normalize_url(it.get("playlist_url", "")) in skip_pu:
+            skipped += 1
+            continue
+        filtered.append(it)
+    if skipped:
+        log.info("源过滤：跳过 %d 条（来源为 failed 且未到重验期）", skipped)
+
+    if cap > 0:
+        grouped = {}
+        for it in filtered:
+            grouped.setdefault(it.get("norm_name") or "", []).append(it)
+        kept = []
+        for lst in grouped.values():
+            # 高信任源优先，同档保持原顺序（稳定，不随响应时间抖动）
+            ordered = sorted(enumerate(lst),
+                             key=lambda p: (0 if p[1].get("trust") == "high" else 1, p[0]))
+            kept.extend(it for _, it in ordered[:cap])
+        dropped = len(filtered) - len(kept)
+        if dropped:
+            log.info("频道配额：每频道最多 %d 条，候选 %d → %d（跳过 %d）",
+                     cap, len(filtered), len(kept), dropped)
+        filtered = kept
+
+    return filtered
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--workers", type=int, default=None, help="并发线程数")
@@ -146,6 +204,7 @@ def main():
         return
     # 注意：高信任源（curated）不再免验证——它们同样可能是死链/被地理封锁，
     # 必须逐条过验证才能进列表，否则会把不可播的源带进播放器。
+    items = _filter_candidates(items, cfg, log)
     if max_n and max_n < len(items):
         log.info("配置限制：本次验证前 %d / %d 条", max_n, len(items))
         items = items[:max_n]
@@ -182,18 +241,27 @@ def main():
     log.info("已写入 %s", VALIDATED_PATH)
 
     # 更新 registry：按 playlist_url 聚合验证结果
+    # ⛔ DO NOT REVERT · 只聚合「本轮真正验证过」的条目（2026-12-31）
+    # 【为什么】候选收敛/--max 会跳过部分条目；旧写法遍历全部 DEDUP 并用
+    #   results.get(norm_url, {}) 补空 dict，导致被跳过的源被判成 0 有效而
+    #   误记 consecutive_failures++，错误淘汰健康源。
+    # 【维护】新增任何「跳过验证」逻辑时，必须保证这里只统计 results 中存在的条目。
     reg = C.read_json(REGISTRY_PATH, default=[])
-    # 建立 norm_url -> channel(含 playlist_url) 映射
+    norm_to_pu = {it["norm_url"]: C.normalize_url(it.get("playlist_url", ""))
+                  for it in items}
     pu_to_results = {}
-    for it in C.read_json(DEDUP_PATH, default=[]):
-        pu_to_results.setdefault(C.normalize_url(it.get("playlist_url", "")), []).append(
-            results.get(it["norm_url"], {}))
+    for nu, r in results.items():
+        pu = norm_to_pu.get(nu)
+        if pu is None:
+            continue
+        pu_to_results.setdefault(pu, []).append(r)
     now = C.now_iso()
     for entry in reg:
         nu = C.normalize_url(entry.get("playlist_url", ""))
         res_list = pu_to_results.get(nu, [])
         if not res_list:
             continue
+        entry["last_attempt"] = now
         valid = sum(1 for r in res_list if r.get("ok"))
         if valid > 0:
             entry["last_verified"] = now
