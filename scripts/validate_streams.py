@@ -111,15 +111,21 @@ def validate_one(item, cfg, log):
             "codec": "", "width": 0, "height": 0, "geo_blocked": False,
             "error": "layer2_no_codec",
         }
-    l3, err = layer3(url, C._default_int(cfg, "validate", "verify_seconds", 5), log)
-    # 通过条件：第一层 + 第二层 + （第三层 或 不强制第三层）
-    ok = l1 and l2 and (l3 or not require_l3)
+    # 第三层仅在 require_layer3=true 时才执行；默认免第三层时直接跳过，
+    # 否则每条通过前两层的流仍要白跑 5~20s 的 ffmpeg，全量验证必然超时。
+    if require_l3:
+        l3, err = layer3(url, C._default_int(cfg, "validate", "verify_seconds", 5), log)
+        ok = l1 and l2 and l3
+        error = "" if ok else ("layer3_play_fail:" + err[:120])
+    else:
+        ok = l1 and l2
+        error = ""
     return {
         "norm_url": item["norm_url"], "url": url, "ok": ok,
         "resp_time_ms": int((time.time() - t0) * 1000), "status": status,
         "codec": info.get("codec", ""), "width": info.get("width", 0),
         "height": info.get("height", 0), "geo_blocked": False,  # 单区域无法可靠判定地理封锁
-        "error": "" if ok else ("layer3_play_fail:" + err[:120]),
+        "error": error,
     }
 
 
