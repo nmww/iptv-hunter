@@ -6,10 +6,10 @@
     "discovered_at": "2026-10-18T16:50:30.618558+08:00",
     "stars": 505,
     "last_push": "2026-10-18T08:48:51Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "CCSH/IPTV",
@@ -29,10 +29,10 @@
     "discovered_at": "2026-10-18T16:50:30.618667+08:00",
     "stars": 505,
     "last_push": "2026-10-18T08:48:51Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "KaashDev/TVapp",
@@ -41,10 +41,10 @@
     "discovered_at": "2026-10-18T16:51:33.628659+08:00",
     "stars": 44,
     "last_push": "2026-09-09T21:03:16Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "dearbulut/iptv",
@@ -154,10 +154,10 @@
     "discovered_at": "2026-10-18T16:52:12.117884+08:00",
     "stars": 1,
     "last_push": "2026-10-14T11:48:08Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "AlbertAnimates/AlbTV",
@@ -177,10 +177,10 @@
     "discovered_at": "2026-10-18T16:52:12.118046+08:00",
     "stars": 1,
     "last_push": "2026-10-14T11:48:08Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "AlbertAnimates/AlbTV",
@@ -200,10 +200,10 @@
     "discovered_at": "2026-10-18T16:52:12.118217+08:00",
     "stars": 1,
     "last_push": "2026-10-14T11:48:08Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "AlbertAnimates/AlbTV",
@@ -223,10 +223,10 @@
     "discovered_at": "2026-10-18T16:52:13.685578+08:00",
     "stars": 1,
     "last_push": "2026-10-15T14:18:31Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "Samhouston010/iptv-fhd",
@@ -235,10 +235,10 @@
     "discovered_at": "2026-10-18T16:52:42.884135+08:00",
     "stars": 0,
     "last_push": "2026-10-18T07:56:43Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "PeiceOfToast/freetv",
@@ -280,10 +280,10 @@
     "discovered_at": "2026-10-18T16:53:23.894090+08:00",
     "stars": 0,
     "last_push": "2026-08-28T23:03:05Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "nmusawer/iptv-by-language-country",
@@ -303,10 +303,10 @@
     "discovered_at": "2026-10-18T16:53:23.894465+08:00",
     "stars": 0,
     "last_push": "2026-08-28T23:03:05Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "nmusawer/iptv-by-language-country",
@@ -381,10 +381,10 @@
     "discovered_at": "2026-10-18T16:53:23.895452+08:00",
     "stars": 0,
     "last_push": "2026-08-28T23:03:05Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "nmusawer/iptv-by-language-country",
@@ -404,10 +404,10 @@
     "discovered_at": "2026-10-18T16:53:23.895770+08:00",
     "stars": 0,
     "last_push": "2026-08-28T23:03:05Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "nmusawer/iptv-by-language-country",
@@ -449,10 +449,10 @@
     "discovered_at": "2026-10-18T16:53:23.896433+08:00",
     "stars": 0,
     "last_push": "2026-08-28T23:03:05Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "nmusawer/iptv-by-language-country",
@@ -461,10 +461,10 @@
     "discovered_at": "2026-10-18T16:53:23.896614+08:00",
     "stars": 0,
     "last_push": "2026-08-28T23:03:05Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "nmusawer/iptv-by-language-country",
@@ -484,10 +484,10 @@
     "discovered_at": "2026-10-18T16:53:23.896975+08:00",
     "stars": 0,
     "last_push": "2026-08-28T23:03:05Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "prakashsellathurai/InterDimensionalCable",
@@ -496,10 +496,10 @@
     "discovered_at": "2026-10-18T16:53:25.904851+08:00",
     "stars": 0,
     "last_push": "2026-10-01T03:00:41Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "benedict-erwin/iptv-curated",
@@ -519,10 +519,10 @@
     "discovered_at": "2026-10-18T16:53:32.624383+08:00",
     "stars": 0,
     "last_push": "2026-07-29T01:02:47Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "iptv-org/iptv",
@@ -542,10 +542,10 @@
     "discovered_at": "2026-10-18T17:19:23.175665+08:00",
     "stars": 141249,
     "last_push": "2026-10-18T00:17:59Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "iptv-org/iptv",
@@ -611,10 +611,10 @@
     "discovered_at": "2026-10-18T17:19:23.177467+08:00",
     "stars": 141249,
     "last_push": "2026-10-18T00:17:59Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "iptv-org/iptv",
@@ -645,10 +645,10 @@
     "discovered_at": "2026-10-18T17:19:23.178984+08:00",
     "stars": 141249,
     "last_push": "2026-10-18T00:17:59Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "iptv-org/iptv",
@@ -657,10 +657,10 @@
     "discovered_at": "2026-10-18T17:19:23.179295+08:00",
     "stars": 141249,
     "last_push": "2026-10-18T00:17:59Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "iptv-org/iptv",
@@ -669,10 +669,10 @@
     "discovered_at": "2026-10-18T17:19:23.179640+08:00",
     "stars": 141249,
     "last_push": "2026-10-18T00:17:59Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "iptv-org/iptv",
@@ -704,9 +704,9 @@
     "stars": 141249,
     "last_push": "2026-10-18T00:17:59Z",
     "last_verified": "2027-01-01T07:00:56.596512+08:00",
-    "consecutive_failures": 0,
-    "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "consecutive_failures": 1,
+    "status": "failed",
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "iptv-org/iptv",
@@ -715,10 +715,10 @@
     "discovered_at": "2026-10-18T17:19:23.181321+08:00",
     "stars": 141249,
     "last_push": "2026-10-18T00:17:59Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "iptv-org/iptv",
@@ -727,10 +727,10 @@
     "discovered_at": "2026-10-18T17:19:23.181665+08:00",
     "stars": 141249,
     "last_push": "2026-10-18T00:17:59Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "iptv-org/iptv",
@@ -751,10 +751,10 @@
     "discovered_at": "2026-10-18T17:19:23.182375+08:00",
     "stars": 141249,
     "last_push": "2026-10-18T00:17:59Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "iptv-org/iptv",
@@ -819,10 +819,10 @@
     "discovered_at": "2026-10-18T17:19:23.184602+08:00",
     "stars": 141249,
     "last_push": "2026-10-18T00:17:59Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "iptv-org/iptv",
@@ -842,10 +842,10 @@
     "discovered_at": "2026-10-18T17:19:23.185387+08:00",
     "stars": 141249,
     "last_push": "2026-10-18T00:17:59Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "iptv-org/iptv",
@@ -854,10 +854,10 @@
     "discovered_at": "2026-10-18T17:19:23.185779+08:00",
     "stars": 141249,
     "last_push": "2026-10-18T00:17:59Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "iptv-org/iptv",
@@ -899,10 +899,10 @@
     "discovered_at": "2026-10-18T17:19:23.187412+08:00",
     "stars": 141249,
     "last_push": "2026-10-18T00:17:59Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "iptv-org/iptv",
@@ -933,10 +933,10 @@
     "discovered_at": "2026-10-18T17:19:23.188677+08:00",
     "stars": 141249,
     "last_push": "2026-10-18T00:17:59Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "iptv-org/iptv",
@@ -945,10 +945,10 @@
     "discovered_at": "2026-10-18T17:19:23.189553+08:00",
     "stars": 141249,
     "last_push": "2026-10-18T00:17:59Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "iptv-org/iptv",
@@ -1013,9 +1013,9 @@
     "stars": 141249,
     "last_push": "2026-10-18T00:17:59Z",
     "last_verified": "2027-01-01T07:00:56.596512+08:00",
-    "consecutive_failures": 0,
-    "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "consecutive_failures": 1,
+    "status": "failed",
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "iptv-org/iptv",
@@ -1024,10 +1024,10 @@
     "discovered_at": "2026-10-18T17:19:23.193685+08:00",
     "stars": 141249,
     "last_push": "2026-10-18T00:17:59Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "fanmingming/live",
@@ -1047,10 +1047,10 @@
     "discovered_at": "2026-10-18T17:19:24.238604+08:00",
     "stars": 21180,
     "last_push": "2026-10-14T23:15:46Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "4gray/iptvnator",
@@ -1081,10 +1081,10 @@
     "discovered_at": "2026-10-18T17:19:25.943640+08:00",
     "stars": 2090,
     "last_push": "2026-10-18T09:08:32Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "oxyroid/M3UAndroid",
@@ -1093,10 +1093,10 @@
     "discovered_at": "2026-10-18T17:19:26.810922+08:00",
     "stars": 1283,
     "last_push": "2026-09-20T02:50:51Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "akiralereal/iptv",
@@ -1105,10 +1105,10 @@
     "discovered_at": "2026-10-18T17:19:27.050323+08:00",
     "stars": 1282,
     "last_push": "2026-10-17T17:47:16Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "best-fan/iptv-sources",
@@ -1150,10 +1150,10 @@
     "discovered_at": "2026-10-18T17:19:33.477932+08:00",
     "stars": 264,
     "last_push": "2026-10-18T08:20:44Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "hayatiptv/iptv",
@@ -1162,10 +1162,10 @@
     "discovered_at": "2026-10-18T17:19:33.964667+08:00",
     "stars": 250,
     "last_push": "2026-10-03T17:34:33Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "infinitel8p/Extreme-InfiniTV",
@@ -1174,10 +1174,10 @@
     "discovered_at": "2026-10-18T17:19:36.590440+08:00",
     "stars": 195,
     "last_push": "2026-10-14T09:00:04Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "TNT-Likely/xplayer",
@@ -1186,10 +1186,10 @@
     "discovered_at": "2026-10-18T17:19:37.039494+08:00",
     "stars": 190,
     "last_push": "2026-08-14T03:48:32Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "LionixQ/Zhejiang_Telecom_IPTV",
@@ -1209,10 +1209,10 @@
     "discovered_at": "2026-10-18T17:19:41.654559+08:00",
     "stars": 143,
     "last_push": "2026-10-18T05:03:46Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "HaNoiIPTV/HaNoiIPTV.m3u",
@@ -1221,10 +1221,10 @@
     "discovered_at": "2026-10-18T17:19:44.805244+08:00",
     "stars": 128,
     "last_push": "2026-10-04T03:17:46Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "Romaxa55/world_ip_tv",
@@ -1244,10 +1244,10 @@
     "discovered_at": "2026-10-18T17:19:46.115794+08:00",
     "stars": 121,
     "last_push": "2026-10-18T02:40:04Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "Mohammad-Aali/MOE-IPTV-Player",
@@ -1256,10 +1256,10 @@
     "discovered_at": "2026-10-18T17:19:49.901168+08:00",
     "stars": 87,
     "last_push": "2026-08-10T13:00:11Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "alantang1977/iptv_api",
@@ -1268,22 +1268,10 @@
     "discovered_at": "2026-10-18T17:19:50.614174+08:00",
     "stars": 85,
     "last_push": "2026-10-17T05:11:42Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
-  },
-  {
-    "source_repo": "karenda-jp/AbemaTV",
-    "playlist_url": "https://raw.githubusercontent.com/karenda-jp/AbemaTV/main/abema240P.m3u",
-    "discovered_via": "github_search",
-    "discovered_at": "2026-10-18T17:34:41.572313+08:00",
-    "stars": 75,
-    "last_push": "2026-10-16T22:36:19Z",
-    "last_verified": null,
-    "consecutive_failures": 3,
-    "status": "failed",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "binhex/iptv",
@@ -1293,9 +1281,9 @@
     "stars": 69,
     "last_push": "2026-10-18T02:17:00Z",
     "last_verified": "2027-01-01T07:00:56.596512+08:00",
-    "consecutive_failures": 0,
-    "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "consecutive_failures": 1,
+    "status": "failed",
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "binhex/iptv",
@@ -1328,10 +1316,10 @@
     "discovered_at": "2026-10-18T17:34:45.856728+08:00",
     "stars": 67,
     "last_push": "2026-10-12T08:12:58Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "sammy0101/hk-iptv-auto",
@@ -1340,10 +1328,10 @@
     "discovered_at": "2026-10-18T17:34:49.760288+08:00",
     "stars": 62,
     "last_push": "2026-10-18T03:28:02Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "iptv-com/iptv",
@@ -1551,10 +1539,10 @@
     "discovered_at": "2026-10-18T17:35:25.727069+08:00",
     "stars": 47,
     "last_push": "2026-10-11T09:31:50Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "xN1ckuz/OpenIPTVItaly",
@@ -1574,58 +1562,10 @@
     "discovered_at": "2026-10-18T17:35:26.720976+08:00",
     "stars": 45,
     "last_push": "2026-10-05T16:29:46Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
-  },
-  {
-    "source_repo": "Beer4Ever83/ipytv",
-    "playlist_url": "https://raw.githubusercontent.com/Beer4Ever83/ipytv/main/tests/resources/m3u8.m3u",
-    "discovered_via": "github_search",
-    "discovered_at": "2026-10-18T17:35:26.721651+08:00",
-    "stars": 45,
-    "last_push": "2026-10-05T16:29:46Z",
-    "last_verified": null,
-    "consecutive_failures": 3,
-    "status": "failed",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
-  },
-  {
-    "source_repo": "Beer4Ever83/ipytv",
-    "playlist_url": "https://raw.githubusercontent.com/Beer4Ever83/ipytv/main/tests/resources/m3u_plus.m3u",
-    "discovered_via": "github_search",
-    "discovered_at": "2026-10-18T17:35:26.722312+08:00",
-    "stars": 45,
-    "last_push": "2026-10-05T16:29:46Z",
-    "last_verified": null,
-    "consecutive_failures": 3,
-    "status": "failed",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
-  },
-  {
-    "source_repo": "Beer4Ever83/ipytv",
-    "playlist_url": "https://raw.githubusercontent.com/Beer4Ever83/ipytv/main/tests/resources/m3u_plus_unencoded_logo.m3u",
-    "discovered_via": "github_search",
-    "discovered_at": "2026-10-18T17:35:26.722969+08:00",
-    "stars": 45,
-    "last_push": "2026-10-05T16:29:46Z",
-    "last_verified": null,
-    "consecutive_failures": 3,
-    "status": "failed",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
-  },
-  {
-    "source_repo": "qiuhaotc/AnHuiLianTongIPTV",
-    "playlist_url": "https://raw.githubusercontent.com/qiuhaotc/AnHuiLianTongIPTV/main/安徽联通IPTV.m3u8",
-    "discovered_via": "github_search",
-    "discovered_at": "2026-10-18T17:35:27.135927+08:00",
-    "stars": 44,
-    "last_push": "2026-08-20T13:39:35Z",
-    "last_verified": null,
-    "consecutive_failures": 3,
-    "status": "failed",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "itsyebekhe/nexa",
@@ -1634,10 +1574,10 @@
     "discovered_at": "2026-10-18T17:35:29.498834+08:00",
     "stars": 42,
     "last_push": "2026-10-12T05:24:10Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "itsyebekhe/nexa",
@@ -1679,10 +1619,10 @@
     "discovered_at": "2026-10-18T17:35:30.205091+08:00",
     "stars": 41,
     "last_push": "2026-10-14T14:16:26Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "ngrch/iptv",
@@ -1691,10 +1631,10 @@
     "discovered_at": "2026-10-18T17:35:30.205777+08:00",
     "stars": 41,
     "last_push": "2026-10-14T14:16:26Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "4yt1k/m3u-autoupdate",
@@ -1709,27 +1649,15 @@
   },
   {
     "source_repo": "4yt1k/m3u-autoupdate",
-    "playlist_url": "https://raw.githubusercontent.com/4yt1k/m3u-autoupdate/master/output/ipv6/result.m3u",
-    "discovered_via": "github_search",
-    "discovered_at": "2026-10-18T17:35:30.605449+08:00",
-    "stars": 40,
-    "last_push": "2026-10-18T06:38:15Z",
-    "last_verified": null,
-    "consecutive_failures": 3,
-    "status": "failed",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
-  },
-  {
-    "source_repo": "4yt1k/m3u-autoupdate",
     "playlist_url": "https://raw.githubusercontent.com/4yt1k/m3u-autoupdate/master/output/result.m3u",
     "discovered_via": "github_search",
     "discovered_at": "2026-10-18T17:35:30.606148+08:00",
     "stars": 40,
     "last_push": "2026-10-18T06:38:15Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "4yt1k/m3u-autoupdate",
@@ -1744,26 +1672,15 @@
   },
   {
     "source_repo": "amazeyourself/m3u",
-    "playlist_url": "https://raw.githubusercontent.com/amazeyourself/m3u/main/Plex/all.m3u",
-    "discovered_via": "github_search",
-    "discovered_at": "2026-10-18T17:35:31.692444+08:00",
-    "stars": 38,
-    "last_push": "2026-10-18T08:47:58Z",
-    "last_verified": null,
-    "consecutive_failures": 3,
-    "status": "failed",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
-  },
-  {
-    "source_repo": "amazeyourself/m3u",
     "playlist_url": "https://raw.githubusercontent.com/amazeyourself/m3u/main/Plex/au.m3u",
     "discovered_via": "github_search",
     "discovered_at": "2026-10-18T17:35:31.693176+08:00",
     "stars": 38,
     "last_push": "2026-10-18T08:47:58Z",
     "last_verified": null,
-    "consecutive_failures": 0,
-    "status": "discovered"
+    "consecutive_failures": 1,
+    "status": "failed",
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "amazeyourself/m3u",
@@ -1773,8 +1690,9 @@
     "stars": 38,
     "last_push": "2026-10-18T08:47:58Z",
     "last_verified": null,
-    "consecutive_failures": 0,
-    "status": "discovered"
+    "consecutive_failures": 1,
+    "status": "failed",
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "amazeyourself/m3u",
@@ -1784,8 +1702,9 @@
     "stars": 38,
     "last_push": "2026-10-18T08:47:58Z",
     "last_verified": null,
-    "consecutive_failures": 0,
-    "status": "discovered"
+    "consecutive_failures": 1,
+    "status": "failed",
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "amazeyourself/m3u",
@@ -1795,8 +1714,9 @@
     "stars": 38,
     "last_push": "2026-10-18T08:47:58Z",
     "last_verified": null,
-    "consecutive_failures": 0,
-    "status": "discovered"
+    "consecutive_failures": 1,
+    "status": "failed",
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "amazeyourself/m3u",
@@ -1806,8 +1726,9 @@
     "stars": 38,
     "last_push": "2026-10-18T08:47:58Z",
     "last_verified": null,
-    "consecutive_failures": 0,
-    "status": "discovered"
+    "consecutive_failures": 1,
+    "status": "failed",
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "amazeyourself/m3u",
@@ -1817,8 +1738,9 @@
     "stars": 38,
     "last_push": "2026-10-18T08:47:58Z",
     "last_verified": null,
-    "consecutive_failures": 0,
-    "status": "discovered"
+    "consecutive_failures": 1,
+    "status": "failed",
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "amazeyourself/m3u",
@@ -1828,8 +1750,9 @@
     "stars": 38,
     "last_push": "2026-10-18T08:47:58Z",
     "last_verified": null,
-    "consecutive_failures": 0,
-    "status": "discovered"
+    "consecutive_failures": 1,
+    "status": "failed",
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "amazeyourself/m3u",
@@ -1839,8 +1762,9 @@
     "stars": 38,
     "last_push": "2026-10-18T08:47:58Z",
     "last_verified": null,
-    "consecutive_failures": 0,
-    "status": "discovered"
+    "consecutive_failures": 1,
+    "status": "failed",
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "sohag1192/Live-Tv-Server",
@@ -1849,10 +1773,10 @@
     "discovered_at": "2026-10-18T17:35:34.320535+08:00",
     "stars": 33,
     "last_push": "2026-10-17T14:21:24Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "Zaman-Topu/Ip-tv-Collection",
@@ -1861,10 +1785,10 @@
     "discovered_at": "2026-10-18T17:35:38.803748+08:00",
     "stars": 29,
     "last_push": "2026-09-19T20:24:47Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "sultanarabi161/filoox-bdix",
@@ -1878,28 +1802,16 @@
     "status": "discovered"
   },
   {
-    "source_repo": "purplescorpion1/youtube-to-m3u",
-    "playlist_url": "https://raw.githubusercontent.com/purplescorpion1/youtube-to-m3u/main/youtubelive.m3u",
-    "discovered_via": "github_search",
-    "discovered_at": "2026-10-18T17:35:51.570137+08:00",
-    "stars": 28,
-    "last_push": "2026-10-03T18:57:53Z",
-    "last_verified": null,
-    "consecutive_failures": 3,
-    "status": "failed",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
-  },
-  {
     "source_repo": "amazeyourself/tamil-local-iptv",
     "playlist_url": "https://raw.githubusercontent.com/amazeyourself/tamil-local-iptv/main/channels-kn.m3u",
     "discovered_via": "github_search",
     "discovered_at": "2026-10-19T02:37:30.408780+08:00",
     "stars": 26,
     "last_push": "2026-10-18T17:48:24Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "amazeyourself/tamil-local-iptv",
@@ -1908,10 +1820,10 @@
     "discovered_at": "2026-10-19T02:37:30.410402+08:00",
     "stars": 26,
     "last_push": "2026-10-18T17:48:24Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "amazeyourself/tamil-local-iptv",
@@ -1920,10 +1832,10 @@
     "discovered_at": "2026-10-19T02:37:30.411877+08:00",
     "stars": 26,
     "last_push": "2026-10-18T17:48:24Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "amazeyourself/tamil-local-iptv",
@@ -1932,10 +1844,10 @@
     "discovered_at": "2026-10-19T02:37:30.413357+08:00",
     "stars": 26,
     "last_push": "2026-10-18T17:48:24Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "wanghailing0119/IPTV-JAPAN-M3U",
@@ -1944,10 +1856,10 @@
     "discovered_at": "2026-10-19T02:37:30.906749+08:00",
     "stars": 25,
     "last_push": "2026-08-01T00:56:05Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "wanghailing0119/IPTV-JAPAN-M3U",
@@ -2025,10 +1937,10 @@
     "discovered_at": "2026-10-19T02:37:33.388460+08:00",
     "stars": 24,
     "last_push": "2026-10-14T20:19:07Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "Alplox/json-teles",
@@ -2257,10 +2169,10 @@
     "discovered_at": "2026-10-19T02:37:33.645219+08:00",
     "stars": 23,
     "last_push": "2026-10-18T10:15:15Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "JMigue85/IPTV-SV",
@@ -2269,10 +2181,10 @@
     "discovered_at": "2026-10-19T02:37:33.646904+08:00",
     "stars": 23,
     "last_push": "2026-10-18T10:15:15Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "JMigue85/IPTV-SV",
@@ -2281,10 +2193,10 @@
     "discovered_at": "2026-10-19T02:37:33.648600+08:00",
     "stars": 23,
     "last_push": "2026-10-18T10:15:15Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "moodiness/polyfin",
@@ -2337,10 +2249,10 @@
     "discovered_at": "2026-10-19T02:37:36.060025+08:00",
     "stars": 21,
     "last_push": "2026-10-15T20:09:18Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "omerdenizhan/IPTV-M3U",
@@ -2419,10 +2331,10 @@
     "discovered_at": "2026-10-19T02:38:40.082486+08:00",
     "stars": 247,
     "last_push": "2026-10-18T17:53:13Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "abusaeeidx/IPTV-Scraper-Zilla",
@@ -2431,10 +2343,10 @@
     "discovered_at": "2026-10-19T02:38:40.084305+08:00",
     "stars": 247,
     "last_push": "2026-10-18T17:53:13Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "abusaeeidx/IPTV-Scraper-Zilla",
@@ -2544,10 +2456,10 @@
     "discovered_at": "2026-10-20T04:57:30.532429+08:00",
     "stars": 0,
     "last_push": "2026-10-19T18:19:30Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "euzu/tuliprox",
@@ -2611,10 +2523,10 @@
     "discovered_at": "2026-10-25T02:47:21.597658+08:00",
     "stars": 1,
     "last_push": "2026-10-24T17:58:13Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "mrdiky71/iptv",
@@ -2623,10 +2535,10 @@
     "discovered_at": "2026-10-26T02:52:21.780147+08:00",
     "stars": 0,
     "last_push": "2026-10-25T09:42:12Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "mrdiky71/iptv",
@@ -2658,8 +2570,9 @@
     "stars": 0,
     "last_push": "2026-10-25T09:42:12Z",
     "last_verified": null,
-    "consecutive_failures": 0,
-    "status": "discovered"
+    "consecutive_failures": 1,
+    "status": "failed",
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "mrdiky71/iptv",
@@ -2679,9 +2592,10 @@
     "discovered_at": "2026-10-26T02:52:21.785125+08:00",
     "stars": 0,
     "last_push": "2026-10-25T09:42:12Z",
-    "last_verified": null,
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
-    "status": "discovered"
+    "status": "verified",
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "mrdiky71/iptv",
@@ -2701,10 +2615,10 @@
     "discovered_at": "2026-10-26T02:52:21.787108+08:00",
     "stars": 0,
     "last_push": "2026-10-25T09:42:12Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "mrdiky71/iptv",
@@ -2714,9 +2628,9 @@
     "stars": 0,
     "last_push": "2026-10-25T09:42:12Z",
     "last_verified": "2027-01-01T07:00:56.596512+08:00",
-    "consecutive_failures": 0,
-    "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "consecutive_failures": 1,
+    "status": "failed",
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "mrdiky71/iptv",
@@ -2725,10 +2639,10 @@
     "discovered_at": "2026-10-26T02:52:21.789114+08:00",
     "stars": 0,
     "last_push": "2026-10-25T09:42:12Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "mrdiky71/iptv",
@@ -2748,10 +2662,10 @@
     "discovered_at": "2026-10-26T02:52:21.791148+08:00",
     "stars": 0,
     "last_push": "2026-10-25T09:42:12Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "mrdiky71/iptv",
@@ -2783,10 +2697,10 @@
     "discovered_at": "2026-10-26T02:52:21.794228+08:00",
     "stars": 0,
     "last_push": "2026-10-25T09:42:12Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "mrdiky71/iptv",
@@ -2795,10 +2709,10 @@
     "discovered_at": "2026-10-26T02:52:21.795260+08:00",
     "stars": 0,
     "last_push": "2026-10-25T09:42:12Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "mrdiky71/iptv",
@@ -2807,10 +2721,10 @@
     "discovered_at": "2026-10-26T02:52:21.796295+08:00",
     "stars": 0,
     "last_push": "2026-10-25T09:42:12Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "mrdiky71/iptv",
@@ -2844,8 +2758,9 @@
     "stars": 0,
     "last_push": "2026-10-25T09:42:12Z",
     "last_verified": null,
-    "consecutive_failures": 0,
-    "status": "discovered"
+    "consecutive_failures": 1,
+    "status": "failed",
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "mrdiky71/iptv",
@@ -2877,9 +2792,9 @@
     "stars": 0,
     "last_push": "2026-10-25T09:42:12Z",
     "last_verified": "2027-01-01T07:00:56.596512+08:00",
-    "consecutive_failures": 0,
-    "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "consecutive_failures": 1,
+    "status": "failed",
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "mrdiky71/iptv",
@@ -2934,9 +2849,10 @@
     "discovered_at": "2026-10-26T02:52:21.807968+08:00",
     "stars": 0,
     "last_push": "2026-10-25T09:42:12Z",
-    "last_verified": null,
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
-    "status": "discovered"
+    "status": "verified",
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "mrdiky71/iptv",
@@ -3199,10 +3115,10 @@
     "discovered_at": "2026-10-30T05:00:46.779172+08:00",
     "stars": 0,
     "last_push": "2026-10-29T05:29:02Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "tedwin-Main/iptv-live",
@@ -3281,9 +3197,9 @@
     "stars": 0,
     "last_push": "2026-11-09T09:01:48Z",
     "last_verified": "2027-01-01T07:00:56.596512+08:00",
-    "consecutive_failures": 0,
-    "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "consecutive_failures": 1,
+    "status": "failed",
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "NoXqc/VesperTV",
@@ -3292,10 +3208,10 @@
     "discovered_at": "2026-11-11T05:47:36.090717+08:00",
     "stars": 62,
     "last_push": "2026-11-10T21:14:30Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "realityofai32-stack/PS4-IPTV",
@@ -3451,10 +3367,10 @@
     "discovered_at": "2026-11-18T07:32:27.099744+08:00",
     "stars": 0,
     "last_push": "2026-11-17T14:09:54Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "OwnerPlugins/pluto-tv-m3u",
@@ -3752,8 +3668,9 @@
     "stars": 40,
     "last_push": "2026-11-16T03:33:07Z",
     "last_verified": null,
-    "consecutive_failures": 1,
-    "status": "failed"
+    "consecutive_failures": 2,
+    "status": "failed",
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "OwnerPlugins/pluto-tv-m3u",
@@ -3763,8 +3680,9 @@
     "stars": 40,
     "last_push": "2026-11-16T03:33:07Z",
     "last_verified": null,
-    "consecutive_failures": 1,
-    "status": "failed"
+    "consecutive_failures": 2,
+    "status": "failed",
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "OwnerPlugins/pluto-tv-m3u",
@@ -3810,8 +3728,9 @@
     "stars": 40,
     "last_push": "2026-11-16T03:33:07Z",
     "last_verified": null,
-    "consecutive_failures": 1,
-    "status": "failed"
+    "consecutive_failures": 2,
+    "status": "failed",
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "OwnerPlugins/pluto-tv-m3u",
@@ -3821,8 +3740,9 @@
     "stars": 40,
     "last_push": "2026-11-16T03:33:07Z",
     "last_verified": null,
-    "consecutive_failures": 1,
-    "status": "failed"
+    "consecutive_failures": 2,
+    "status": "failed",
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "OwnerPlugins/pluto-tv-m3u",
@@ -4036,8 +3956,9 @@
     "stars": 40,
     "last_push": "2026-11-16T03:33:07Z",
     "last_verified": null,
-    "consecutive_failures": 1,
-    "status": "failed"
+    "consecutive_failures": 2,
+    "status": "failed",
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "OwnerPlugins/pluto-tv-m3u",
@@ -4059,8 +3980,9 @@
     "stars": 0,
     "last_push": "2026-11-21T19:28:02Z",
     "last_verified": null,
-    "consecutive_failures": 0,
-    "status": "discovered"
+    "consecutive_failures": 1,
+    "status": "failed",
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "saeidrahmanbd/BDIX-IPTV",
@@ -4069,10 +3991,10 @@
     "discovered_at": "2026-11-23T05:53:29.567294+08:00",
     "stars": 21,
     "last_push": "2026-11-22T17:11:42Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "saeidrahmanbd/BDIX-IPTV",
@@ -4081,10 +4003,10 @@
     "discovered_at": "2026-11-23T05:53:29.569901+08:00",
     "stars": 21,
     "last_push": "2026-11-22T17:11:42Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "ashik4u/iptv-m3u-bot",
@@ -4171,10 +4093,10 @@
     "discovered_at": "2026-11-26T08:14:24.206140+08:00",
     "stars": 21,
     "last_push": "2026-11-25T22:00:20Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "Inliang/tvbox",
@@ -4183,10 +4105,10 @@
     "discovered_at": "2026-11-26T08:14:24.208687+08:00",
     "stars": 21,
     "last_push": "2026-11-25T22:00:20Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "Inliang/tvbox",
@@ -4195,10 +4117,10 @@
     "discovered_at": "2026-11-26T08:14:24.211231+08:00",
     "stars": 21,
     "last_push": "2026-11-25T22:00:20Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "Inliang/tvbox",
@@ -4240,9 +4162,10 @@
     "discovered_at": "2026-11-26T08:14:24.221477+08:00",
     "stars": 21,
     "last_push": "2026-11-25T22:00:20Z",
-    "last_verified": "2026-12-31T10:38:36.620706+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
-    "status": "verified"
+    "status": "verified",
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "Inliang/tvbox",
@@ -4252,9 +4175,9 @@
     "stars": 21,
     "last_push": "2026-11-25T22:00:20Z",
     "last_verified": "2027-01-01T07:00:56.596512+08:00",
-    "consecutive_failures": 0,
-    "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "consecutive_failures": 1,
+    "status": "failed",
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "Inliang/tvbox",
@@ -4263,10 +4186,10 @@
     "discovered_at": "2026-11-26T08:14:24.226802+08:00",
     "stars": 21,
     "last_push": "2026-11-25T22:00:20Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "Trias1/tv-zt",
@@ -4275,10 +4198,10 @@
     "discovered_at": "2026-11-27T08:24:20.152430+08:00",
     "stars": 0,
     "last_push": "2026-11-26T15:16:02Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "Trias1/tv-zt",
@@ -4321,10 +4244,10 @@
     "discovered_at": "2026-11-29T06:38:47.590525+08:00",
     "stars": 0,
     "last_push": "2026-11-28T22:00:16Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "skydeadpeng/hongguo-android-cast",
@@ -4369,10 +4292,10 @@
     "discovered_at": "2026-12-02T21:44:05.541152+08:00",
     "stars": 240,
     "last_push": "2026-12-02T11:55:53Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "skydeadpeng/hongguo-android-cast",
@@ -4392,10 +4315,10 @@
     "discovered_at": "2026-12-02T21:44:05.546964+08:00",
     "stars": 240,
     "last_push": "2026-12-02T11:55:53Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "skydeadpeng/hongguo-android-cast",
@@ -4774,10 +4697,10 @@
     "discovered_at": "2026-12-02T21:44:05.636172+08:00",
     "stars": 240,
     "last_push": "2026-12-02T11:55:53Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "skydeadpeng/hongguo-android-cast",
@@ -5018,10 +4941,10 @@
     "discovered_at": "2026-12-08T12:57:13.089163+08:00",
     "stars": 21,
     "last_push": "2026-12-07T13:38:07Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "nexonic-technologies/nexonic-iptv",
@@ -5206,10 +5129,10 @@
     "discovered_at": "2026-12-08T12:57:13.148368+08:00",
     "stars": 21,
     "last_push": "2026-12-07T13:38:07Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "nexonic-technologies/nexonic-iptv",
@@ -5779,10 +5702,10 @@
     "discovered_at": "2026-12-15T20:44:27.710641+08:00",
     "stars": 2,
     "last_push": "2026-12-15T11:15:23Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "wangjiayun110-art/iptv-web",
@@ -5836,10 +5759,10 @@
     "discovered_at": "2026-12-15T20:44:27.721628+08:00",
     "stars": 2,
     "last_push": "2026-12-15T11:15:23Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "wangjiayun110-art/iptv-web",
@@ -5848,10 +5771,10 @@
     "discovered_at": "2026-12-15T20:44:27.723786+08:00",
     "stars": 2,
     "last_push": "2026-12-15T11:15:23Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "wangjiayun110-art/iptv-web",
@@ -5871,10 +5794,10 @@
     "discovered_at": "2026-12-15T20:44:27.728170+08:00",
     "stars": 2,
     "last_push": "2026-12-15T11:15:23Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "wangjiayun110-art/iptv-web",
@@ -5883,10 +5806,10 @@
     "discovered_at": "2026-12-15T20:44:27.730342+08:00",
     "stars": 2,
     "last_push": "2026-12-15T11:15:23Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "cicivi/jsyd-iptv",
@@ -5930,10 +5853,10 @@
     "discovered_at": "2026-12-19T04:32:57.254735+08:00",
     "stars": 21,
     "last_push": "2026-12-15T11:12:54Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "DevelopersCoffee/airo",
@@ -5942,10 +5865,10 @@
     "discovered_at": "2026-12-19T04:32:57.259372+08:00",
     "stars": 21,
     "last_push": "2026-12-15T11:12:54Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "DevelopersCoffee/airo",
@@ -5954,10 +5877,10 @@
     "discovered_at": "2026-12-19T04:32:57.263628+08:00",
     "stars": 21,
     "last_push": "2026-12-15T11:12:54Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "DevelopersCoffee/airo",
@@ -5977,10 +5900,10 @@
     "discovered_at": "2026-12-19T04:32:57.272014+08:00",
     "stars": 21,
     "last_push": "2026-12-15T11:12:54Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "DevelopersCoffee/airo",
@@ -6024,10 +5947,10 @@
     "discovered_at": "2026-12-22T06:54:48.011022+08:00",
     "stars": 21,
     "last_push": "2026-12-19T03:02:20Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "Kepler75/StremioK",
@@ -6202,10 +6125,10 @@
     "discovered_at": "2026-12-27T04:03:34.242545+08:00",
     "stars": 30713,
     "last_push": "2026-12-26T07:32:22Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "imDazui/Tvlist-awesome-m3u-m3u8",
@@ -6226,10 +6149,10 @@
     "discovered_at": "2026-12-27T04:03:34.249446+08:00",
     "stars": 30713,
     "last_push": "2026-12-26T07:32:22Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "imDazui/Tvlist-awesome-m3u-m3u8",
@@ -6263,8 +6186,9 @@
     "stars": 30713,
     "last_push": "2026-12-26T07:32:22Z",
     "last_verified": null,
-    "consecutive_failures": 1,
-    "status": "failed"
+    "consecutive_failures": 2,
+    "status": "failed",
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "imDazui/Tvlist-awesome-m3u-m3u8",
@@ -6297,10 +6221,10 @@
     "discovered_at": "2026-12-27T04:03:34.269208+08:00",
     "stars": 30713,
     "last_push": "2026-12-26T07:32:22Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "imDazui/Tvlist-awesome-m3u-m3u8",
@@ -6728,10 +6652,10 @@
     "discovered_at": "2026-12-27T04:03:34.404060+08:00",
     "stars": 30713,
     "last_push": "2026-12-26T07:32:22Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "imDazui/Tvlist-awesome-m3u-m3u8",
@@ -7012,10 +6936,10 @@
     "discovered_at": "2026-12-31T05:56:58.993715+08:00",
     "stars": 0,
     "last_push": "2026-12-30T17:57:07Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "hbelardita/argentina-tv-m3u",
@@ -7024,10 +6948,10 @@
     "discovered_at": "2026-12-31T05:56:58.997008+08:00",
     "stars": 0,
     "last_push": "2026-12-30T17:57:07Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "hbelardita/argentina-tv-m3u",
@@ -7036,10 +6960,10 @@
     "discovered_at": "2026-12-31T05:56:59.000145+08:00",
     "stars": 0,
     "last_push": "2026-12-30T17:57:07Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "BluneDev/Tellie",
@@ -7060,10 +6984,10 @@
     "discovered_at": "2027-01-01T05:50:00.300261+08:00",
     "stars": 261,
     "last_push": "2026-12-31T06:17:50Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "dzh0ni/iPTV-FREE-LIST",
@@ -7072,10 +6996,10 @@
     "discovered_at": "2027-01-01T05:50:00.302903+08:00",
     "stars": 261,
     "last_push": "2026-12-31T06:17:50Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "dzh0ni/iPTV-FREE-LIST",
@@ -7084,10 +7008,10 @@
     "discovered_at": "2027-01-01T05:50:00.305385+08:00",
     "stars": 261,
     "last_push": "2026-12-31T06:17:50Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "dzh0ni/iPTV-FREE-LIST",
@@ -7096,10 +7020,10 @@
     "discovered_at": "2027-01-01T05:50:00.307880+08:00",
     "stars": 261,
     "last_push": "2026-12-31T06:17:50Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "dzh0ni/iPTV-FREE-LIST",
@@ -7108,10 +7032,10 @@
     "discovered_at": "2027-01-01T05:50:00.310376+08:00",
     "stars": 261,
     "last_push": "2026-12-31T06:17:50Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "dzh0ni/iPTV-FREE-LIST",
@@ -7120,10 +7044,10 @@
     "discovered_at": "2027-01-01T05:50:00.312858+08:00",
     "stars": 261,
     "last_push": "2026-12-31T06:17:50Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "dzh0ni/iPTV-FREE-LIST",
@@ -7132,10 +7056,10 @@
     "discovered_at": "2027-01-01T05:50:00.315424+08:00",
     "stars": 261,
     "last_push": "2026-12-31T06:17:50Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "dzh0ni/iPTV-FREE-LIST",
@@ -7144,10 +7068,10 @@
     "discovered_at": "2027-01-01T05:50:00.317911+08:00",
     "stars": 261,
     "last_push": "2026-12-31T06:17:50Z",
-    "last_verified": "2027-01-01T07:00:56.596512+08:00",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
     "consecutive_failures": 0,
     "status": "verified",
-    "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
   },
   {
     "source_repo": "dzh0ni/iPTV-FREE-LIST",
@@ -7160,5 +7084,565 @@
     "consecutive_failures": 0,
     "status": "verified",
     "last_attempt": "2027-01-01T07:00:56.596512+08:00"
+  },
+  {
+    "source_repo": "bsogulcan/another-iptv-player",
+    "playlist_url": "https://raw.githubusercontent.com/bsogulcan/another-iptv-player/main/shared/fixtures/m3u/attributes.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2027-01-02T06:00:21.489305+08:00",
+    "stars": 168,
+    "last_push": "2026-12-07T11:40:45Z",
+    "last_verified": null,
+    "consecutive_failures": 1,
+    "status": "failed",
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
+  },
+  {
+    "source_repo": "bsogulcan/another-iptv-player",
+    "playlist_url": "https://raw.githubusercontent.com/bsogulcan/another-iptv-player/main/shared/fixtures/m3u/basic.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2027-01-02T06:00:21.493582+08:00",
+    "stars": 168,
+    "last_push": "2026-12-07T11:40:45Z",
+    "last_verified": null,
+    "consecutive_failures": 1,
+    "status": "failed",
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
+  },
+  {
+    "source_repo": "bsogulcan/another-iptv-player",
+    "playlist_url": "https://raw.githubusercontent.com/bsogulcan/another-iptv-player/main/shared/fixtures/m3u/continuation.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2027-01-02T06:00:21.497260+08:00",
+    "stars": 168,
+    "last_push": "2026-12-07T11:40:45Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "bsogulcan/another-iptv-player",
+    "playlist_url": "https://raw.githubusercontent.com/bsogulcan/another-iptv-player/main/shared/fixtures/m3u/diagnostics.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2027-01-02T06:00:21.500906+08:00",
+    "stars": 168,
+    "last_push": "2026-12-07T11:40:45Z",
+    "last_verified": null,
+    "consecutive_failures": 1,
+    "status": "failed",
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
+  },
+  {
+    "source_repo": "bsogulcan/another-iptv-player",
+    "playlist_url": "https://raw.githubusercontent.com/bsogulcan/another-iptv-player/main/shared/fixtures/m3u/extgrp.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2027-01-02T06:00:21.504560+08:00",
+    "stars": 168,
+    "last_push": "2026-12-07T11:40:45Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "bsogulcan/another-iptv-player",
+    "playlist_url": "https://raw.githubusercontent.com/bsogulcan/another-iptv-player/main/shared/fixtures/m3u/header-epg-url.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2027-01-02T06:00:21.508229+08:00",
+    "stars": 168,
+    "last_push": "2026-12-07T11:40:45Z",
+    "last_verified": null,
+    "consecutive_failures": 1,
+    "status": "failed",
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
+  },
+  {
+    "source_repo": "bsogulcan/another-iptv-player",
+    "playlist_url": "https://raw.githubusercontent.com/bsogulcan/another-iptv-player/main/shared/fixtures/m3u/kodiprop-alt.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2027-01-02T06:00:21.511923+08:00",
+    "stars": 168,
+    "last_push": "2026-12-07T11:40:45Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "bsogulcan/another-iptv-player",
+    "playlist_url": "https://raw.githubusercontent.com/bsogulcan/another-iptv-player/main/shared/fixtures/m3u/kodiprop.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2027-01-02T06:00:21.515659+08:00",
+    "stars": 168,
+    "last_push": "2026-12-07T11:40:45Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "bsogulcan/another-iptv-player",
+    "playlist_url": "https://raw.githubusercontent.com/bsogulcan/another-iptv-player/main/shared/fixtures/m3u/vlcopt.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2027-01-02T06:00:21.519365+08:00",
+    "stars": 168,
+    "last_push": "2026-12-07T11:40:45Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "aria-tv/aria",
+    "playlist_url": "https://raw.githubusercontent.com/aria-tv/aria/main/aria+.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2027-01-02T06:00:30.196233+08:00",
+    "stars": 64,
+    "last_push": "2027-01-01T21:54:52Z",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
+    "consecutive_failures": 0,
+    "status": "verified",
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
+  },
+  {
+    "source_repo": "aria-tv/aria",
+    "playlist_url": "https://raw.githubusercontent.com/aria-tv/aria/main/aria+/Arab World.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2027-01-02T06:00:30.199992+08:00",
+    "stars": 64,
+    "last_push": "2027-01-01T21:54:52Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "aria-tv/aria",
+    "playlist_url": "https://raw.githubusercontent.com/aria-tv/aria/main/aria+/Aria_Fast.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2027-01-02T06:00:30.203721+08:00",
+    "stars": 64,
+    "last_push": "2027-01-01T21:54:52Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "aria-tv/aria",
+    "playlist_url": "https://raw.githubusercontent.com/aria-tv/aria/main/aria+/Czech_Republic.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2027-01-02T06:00:30.207463+08:00",
+    "stars": 64,
+    "last_push": "2027-01-01T21:54:52Z",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
+    "consecutive_failures": 0,
+    "status": "verified",
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
+  },
+  {
+    "source_repo": "aria-tv/aria",
+    "playlist_url": "https://raw.githubusercontent.com/aria-tv/aria/main/aria+/Czechia.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2027-01-02T06:00:30.211220+08:00",
+    "stars": 64,
+    "last_push": "2027-01-01T21:54:52Z",
+    "last_verified": "2027-01-02T06:57:30.238162+08:00",
+    "consecutive_failures": 0,
+    "status": "verified",
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
+  },
+  {
+    "source_repo": "aria-tv/aria",
+    "playlist_url": "https://raw.githubusercontent.com/aria-tv/aria/main/aria+/Eurovision_Song_Contest_Asia_On_Aria_November_14Th.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2027-01-02T06:00:30.214974+08:00",
+    "stars": 64,
+    "last_push": "2027-01-01T21:54:52Z",
+    "last_verified": null,
+    "consecutive_failures": 1,
+    "status": "failed",
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
+  },
+  {
+    "source_repo": "aria-tv/aria",
+    "playlist_url": "https://raw.githubusercontent.com/aria-tv/aria/main/aria+/Slovakia.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2027-01-02T06:00:30.218737+08:00",
+    "stars": 64,
+    "last_push": "2027-01-01T21:54:52Z",
+    "last_verified": null,
+    "consecutive_failures": 1,
+    "status": "failed",
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
+  },
+  {
+    "source_repo": "aria-tv/aria",
+    "playlist_url": "https://raw.githubusercontent.com/aria-tv/aria/main/aria+/africa.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2027-01-02T06:00:30.222495+08:00",
+    "stars": 64,
+    "last_push": "2027-01-01T21:54:52Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "aria-tv/aria",
+    "playlist_url": "https://raw.githubusercontent.com/aria-tv/aria/main/aria+/albania.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2027-01-02T06:00:30.226256+08:00",
+    "stars": 64,
+    "last_push": "2027-01-01T21:54:52Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "aria-tv/aria",
+    "playlist_url": "https://raw.githubusercontent.com/aria-tv/aria/main/aria+/andorra.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2027-01-02T06:00:30.230026+08:00",
+    "stars": 64,
+    "last_push": "2027-01-01T21:54:52Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "aria-tv/aria",
+    "playlist_url": "https://raw.githubusercontent.com/aria-tv/aria/main/aria+/arab-world.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2027-01-02T06:00:30.233829+08:00",
+    "stars": 64,
+    "last_push": "2027-01-01T21:54:52Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "aria-tv/aria",
+    "playlist_url": "https://raw.githubusercontent.com/aria-tv/aria/main/aria+/arab_world.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2027-01-02T06:00:30.237615+08:00",
+    "stars": 64,
+    "last_push": "2027-01-01T21:54:52Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "aria-tv/aria",
+    "playlist_url": "https://raw.githubusercontent.com/aria-tv/aria/main/aria+/argentina.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2027-01-02T06:00:30.241413+08:00",
+    "stars": 64,
+    "last_push": "2027-01-01T21:54:52Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "aria-tv/aria",
+    "playlist_url": "https://raw.githubusercontent.com/aria-tv/aria/main/aria+/aria-fast-channels.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2027-01-02T06:00:30.245224+08:00",
+    "stars": 64,
+    "last_push": "2027-01-01T21:54:52Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "aria-tv/aria",
+    "playlist_url": "https://raw.githubusercontent.com/aria-tv/aria/main/aria+/aria_exclusive.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2027-01-02T06:00:30.249036+08:00",
+    "stars": 64,
+    "last_push": "2027-01-01T21:54:52Z",
+    "last_verified": null,
+    "consecutive_failures": 1,
+    "status": "failed",
+    "last_attempt": "2027-01-02T06:57:30.238162+08:00"
+  },
+  {
+    "source_repo": "aria-tv/aria",
+    "playlist_url": "https://raw.githubusercontent.com/aria-tv/aria/main/aria+/aria_web_channels.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2027-01-02T06:00:30.252861+08:00",
+    "stars": 64,
+    "last_push": "2027-01-01T21:54:52Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "aria-tv/aria",
+    "playlist_url": "https://raw.githubusercontent.com/aria-tv/aria/main/aria+/armenia.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2027-01-02T06:00:30.256772+08:00",
+    "stars": 64,
+    "last_push": "2027-01-01T21:54:52Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "aria-tv/aria",
+    "playlist_url": "https://raw.githubusercontent.com/aria-tv/aria/main/aria+/australia.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2027-01-02T06:00:30.260592+08:00",
+    "stars": 64,
+    "last_push": "2027-01-01T21:54:52Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "aria-tv/aria",
+    "playlist_url": "https://raw.githubusercontent.com/aria-tv/aria/main/aria+/austria.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2027-01-02T06:00:30.264411+08:00",
+    "stars": 64,
+    "last_push": "2027-01-01T21:54:52Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "aria-tv/aria",
+    "playlist_url": "https://raw.githubusercontent.com/aria-tv/aria/main/aria+/azerbaijan.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2027-01-02T06:00:30.268259+08:00",
+    "stars": 64,
+    "last_push": "2027-01-01T21:54:52Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "aria-tv/aria",
+    "playlist_url": "https://raw.githubusercontent.com/aria-tv/aria/main/aria+/bangladesh.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2027-01-02T06:00:30.272087+08:00",
+    "stars": 64,
+    "last_push": "2027-01-01T21:54:52Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "aria-tv/aria",
+    "playlist_url": "https://raw.githubusercontent.com/aria-tv/aria/main/aria+/belarus.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2027-01-02T06:00:30.275932+08:00",
+    "stars": 64,
+    "last_push": "2027-01-01T21:54:52Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "aria-tv/aria",
+    "playlist_url": "https://raw.githubusercontent.com/aria-tv/aria/main/aria+/belgium.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2027-01-02T06:00:30.279788+08:00",
+    "stars": 64,
+    "last_push": "2027-01-01T21:54:52Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "aria-tv/aria",
+    "playlist_url": "https://raw.githubusercontent.com/aria-tv/aria/main/aria+/bosnia_and_herzegovina.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2027-01-02T06:00:30.283661+08:00",
+    "stars": 64,
+    "last_push": "2027-01-01T21:54:52Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "aria-tv/aria",
+    "playlist_url": "https://raw.githubusercontent.com/aria-tv/aria/main/aria+/brazil.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2027-01-02T06:00:30.287704+08:00",
+    "stars": 64,
+    "last_push": "2027-01-01T21:54:52Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "aria-tv/aria",
+    "playlist_url": "https://raw.githubusercontent.com/aria-tv/aria/main/aria+/bulgaria.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2027-01-02T06:00:30.291614+08:00",
+    "stars": 64,
+    "last_push": "2027-01-01T21:54:52Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "aria-tv/aria",
+    "playlist_url": "https://raw.githubusercontent.com/aria-tv/aria/main/aria+/cambodia.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2027-01-02T06:00:30.295485+08:00",
+    "stars": 64,
+    "last_push": "2027-01-01T21:54:52Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "aria-tv/aria",
+    "playlist_url": "https://raw.githubusercontent.com/aria-tv/aria/main/aria+/canada.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2027-01-02T06:00:30.299374+08:00",
+    "stars": 64,
+    "last_push": "2027-01-01T21:54:52Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "aria-tv/aria",
+    "playlist_url": "https://raw.githubusercontent.com/aria-tv/aria/main/aria+/caribbean.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2027-01-02T06:00:30.303249+08:00",
+    "stars": 64,
+    "last_push": "2027-01-01T21:54:52Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "aria-tv/aria",
+    "playlist_url": "https://raw.githubusercontent.com/aria-tv/aria/main/aria+/chile.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2027-01-02T06:00:30.307146+08:00",
+    "stars": 64,
+    "last_push": "2027-01-01T21:54:52Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "aria-tv/aria",
+    "playlist_url": "https://raw.githubusercontent.com/aria-tv/aria/main/aria+/china.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2027-01-02T06:00:30.311019+08:00",
+    "stars": 64,
+    "last_push": "2027-01-01T21:54:52Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "aria-tv/aria",
+    "playlist_url": "https://raw.githubusercontent.com/aria-tv/aria/main/aria+/columbia.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2027-01-02T06:00:30.314933+08:00",
+    "stars": 64,
+    "last_push": "2027-01-01T21:54:52Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "aria-tv/aria",
+    "playlist_url": "https://raw.githubusercontent.com/aria-tv/aria/main/aria+/costa_rica.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2027-01-02T06:00:30.318849+08:00",
+    "stars": 64,
+    "last_push": "2027-01-01T21:54:52Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "aria-tv/aria",
+    "playlist_url": "https://raw.githubusercontent.com/aria-tv/aria/main/aria+/croatia.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2027-01-02T06:00:30.322771+08:00",
+    "stars": 64,
+    "last_push": "2027-01-01T21:54:52Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "aria-tv/aria",
+    "playlist_url": "https://raw.githubusercontent.com/aria-tv/aria/main/aria+/cyprus.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2027-01-02T06:00:30.326696+08:00",
+    "stars": 64,
+    "last_push": "2027-01-01T21:54:52Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "aria-tv/aria",
+    "playlist_url": "https://raw.githubusercontent.com/aria-tv/aria/main/aria+/czechia.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2027-01-02T06:00:30.330623+08:00",
+    "stars": 64,
+    "last_push": "2027-01-01T21:54:52Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "aria-tv/aria",
+    "playlist_url": "https://raw.githubusercontent.com/aria-tv/aria/main/aria+/denmark.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2027-01-02T06:00:30.334578+08:00",
+    "stars": 64,
+    "last_push": "2027-01-01T21:54:52Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "aria-tv/aria",
+    "playlist_url": "https://raw.githubusercontent.com/aria-tv/aria/main/aria+/escasia.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2027-01-02T06:00:30.338514+08:00",
+    "stars": 64,
+    "last_push": "2027-01-01T21:54:52Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "aria-tv/aria",
+    "playlist_url": "https://raw.githubusercontent.com/aria-tv/aria/main/aria+/estonia.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2027-01-02T06:00:30.342545+08:00",
+    "stars": 64,
+    "last_push": "2027-01-01T21:54:52Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "aria-tv/aria",
+    "playlist_url": "https://raw.githubusercontent.com/aria-tv/aria/main/aria+/faroe_islands.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2027-01-02T06:00:30.346486+08:00",
+    "stars": 64,
+    "last_push": "2027-01-01T21:54:52Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
+  },
+  {
+    "source_repo": "aria-tv/aria",
+    "playlist_url": "https://raw.githubusercontent.com/aria-tv/aria/main/aria+/finland.m3u",
+    "discovered_via": "github_search",
+    "discovered_at": "2027-01-02T06:00:30.350474+08:00",
+    "stars": 64,
+    "last_push": "2027-01-01T21:54:52Z",
+    "last_verified": null,
+    "consecutive_failures": 0,
+    "status": "discovered"
   }
 ]
